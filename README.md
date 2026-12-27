@@ -10,6 +10,23 @@ I build AI workers that find leads, answer customers, write content and run oper
 
 **Also building → [TommyAPI](https://tommyapi.com/en/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_intro)**, a pay-as-you-go API gateway. You need 100 boxes. The supplier with the lowest unit price ships in cartons of 24. Does that offer still win with free shipping? [Compare all three quotes in your browser](https://tommyapi.com/examples/quote-sheet/?utm_source=github&utm_medium=profile&utm_campaign=wb_mobile&utm_content=from_github#en).
 
+<details>
+<summary>Try the same quotes in Codex · 用自己的模型比价</summary>
+
+Paste this into a chat. No skill needed.
+
+> I need 100 identical boxes. I can buy extras. A charges ¥9.60 each plus ¥80 shipping. B charges ¥10 each, minimum 120, shipping included. C charges ¥9.30 each, packs of 24 only, shipping included. All prices include tax. What would I pay each supplier? What's the gap between the two lowest totals?
+
+Want to try it again with [Quote Check](https://tommyapi.com/.well-known/agent-skills/quote-check.txt)? The rules are in Chinese. On Node.js 22.20.0 or newer, this runs the skills CLI and lists the skill without installing it:
+
+```sh
+npx skills@1.12.2 add https://tommyapi.com --list --no-telemetry
+```
+
+To copy it into a fresh Codex project, replace `--list` with `--skill quote-check -a codex -p --copy`. Check the folder before you confirm. Ask again and compare the totals.
+
+</details>
+
 [WorkBuddy 接入卡](https://tommyapi.com/start/workbuddy/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_wb) · [按用量比较模型费用](https://tommyapi.com/pricing/compare/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_price)
 
 ### Open source
