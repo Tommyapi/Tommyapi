@@ -8,7 +8,7 @@ I build AI workers that find leads, answer customers, write content and run oper
 
 一个人，带一支 AI 军团：AI 员工定制 · 7×24 自动获客 · 企业 AI 落地 · 一个 Key 用遍顶级模型。
 
-**Also building → [TommyAPI](https://tommyapi.com/en/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_intro)**, a pay-as-you-go API gateway. [Try this two-turn test with any model](https://tommyapi.com/examples/quote-check/quote-test-en.txt?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_case). You need 100 boxes. The supplier with the lowest unit price ships in cartons of 24. Does that offer still win with free shipping?
+**Also building → [TommyAPI](https://tommyapi.com/en/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_intro)**, a pay-as-you-go API gateway. You need 100 boxes. The supplier with the lowest unit price ships in cartons of 24. Does that offer still win with free shipping? [Compare all three quotes in your browser](https://tommyapi.com/examples/quote-sheet/?utm_source=github&utm_medium=profile&utm_campaign=wb_mobile&utm_content=from_github#en).
 
 [WorkBuddy 接入卡](https://tommyapi.com/start/workbuddy/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_wb) · [按用量比较模型费用](https://tommyapi.com/pricing/compare/?utm_source=github&utm_medium=profile&utm_campaign=gh_profile&utm_content=profile_price)
 
