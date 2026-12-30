@@ -24,6 +24,7 @@ Indie builder shipping production AI gateways, browser media editors, quantitati
 | [dsh-deepseek-web-kit](https://github.com/Tommyapi/dsh-deepseek-web-kit) | DeepSeek web chat as an OpenAI-compatible API, one command |
 | [jobhunt-autopilot](https://github.com/Tommyapi/jobhunt-autopilot) | AI-agent job-hunting autopilot |
 | [digital-human-koubo](https://github.com/Tommyapi/digital-human-koubo) | Talking-head videos from one photo |
+| [bilingual-subtitle-burner](https://github.com/Tommyapi/bilingual-subtitle-burner) | Transcribes Chinese speech locally and burns Chinese captions and your English translations into video with FFmpeg |
 | [meli-collector](https://github.com/Tommyapi/meli-collector) | Collect Mercado Libre listings through your own browser session |
 | [screen-split](https://github.com/Tommyapi/screen-split) | Tiny Windows daemon that keeps your work on one monitor and games on the other |
 
